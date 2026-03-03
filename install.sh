@@ -29,7 +29,7 @@ echo "Installing Docker..."
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
 echo "Adding current user to docker group..."
-sudo usermod -aG docker $USER
+sudo usermod -aG docker $(logname)
 
 echo "Docker installation complete!"
 echo "Please log out and log back in (or run 'newgrp docker') to apply group changes."
